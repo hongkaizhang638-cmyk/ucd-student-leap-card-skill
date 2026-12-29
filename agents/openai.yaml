@@ -1,0 +1,4 @@
+interface:
+  display_name: "UCD学生领取 Leap Card 的 skill"
+  short_description: "协助 UCD 学生申请或重新申请 Leap Card，并核对付款、审核和本人领卡要求"
+  default_prompt: "使用 $ucd-student-leap-card 帮我办理 UCD 学生 Leap Card，核对已有申请状态，完成资料上传并指导付款和领取。"
